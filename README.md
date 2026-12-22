@@ -8,15 +8,15 @@ An academic client–server prototype for monitoring solar PV and battery parame
 
 ### System Overview
 
-![System Overview](screenshots/dashboard_overview.png)
+![System Overview](dashboard_overview.png)
 
 ### Monitoring Charts
 
-![Monitoring Charts](screenshots/dashboard_charts.png)
+![Monitoring Charts](dashboard_charts.png)
 
 ### Tower Offline Detection
 
-![Tower Offline Detection](screenshots/tower_offline.png)
+![Tower Offline Detection](tower_offline_1.png)
 
 Demonstration of simulated monitoring data and communication
 failure detection in a local testing environment.
