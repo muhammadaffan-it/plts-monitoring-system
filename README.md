@@ -4,6 +4,23 @@ An academic client–server prototype for monitoring solar PV and battery parame
 
 **Simulation only:** all electrical values are synthetic. The prototype was tested on a single computer via loopback, not deployed to a company's production network or connected to physical MPPT hardware.
 
+## Dashboard Preview
+
+### System Overview
+
+![System Overview](screenshots/dashboard_overview.png)
+
+### Monitoring Charts
+
+![Monitoring Charts](screenshots/dashboard_charts.png)
+
+### Tower Offline Detection
+
+![Tower Offline Detection](screenshots/tower_offline.png)
+
+Demonstration of simulated monitoring data and communication
+failure detection in a local testing environment.
+
 ## Architecture
 
 ```mermaid
